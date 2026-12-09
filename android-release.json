@@ -1,11 +1,11 @@
 {
   "applicationId": "com.venomee.rivalsheist",
-  "versionCode": 2271,
-  "versionName": "1.0.2271",
-  "bytes": 190339742,
+  "versionCode": 2281,
+  "versionName": "1.0.2281",
+  "bytes": 194211251,
   "minSdk": 24,
   "targetSdk": 36,
-  "sha256": "0ad2300c76845b23465529b8a8e9b6b1c658a6e2e047eadb59fc9e163e8dea89",
+  "sha256": "16248a0742c9e4a242927b4caece995968c5b567c339fc776fdead95f16098b6",
   "certificateSha256": "f863212a5cc6b91b7a3a92b298f087491943e1e08add0cc33b9425994dc0ab54",
-  "sourceCommit": "606224a016f468b3ed94a8ef176abbc5854d28f0"
+  "sourceCommit": "d18e357fedfaf5bb3e0eab623a24f706997208dd"
 }
